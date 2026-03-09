@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram Signup</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+
+            <form id="signupForm">
+
+  <label>Mobile number or email</label>
+  <input id="emailOrMobile" type="text" placeholder="Mobile number or email" required>
+
+  <label>Password</label>
+  <input id="password" type="password" placeholder="Password" required>
+
+  <label>Birthday</label>
+  <div class="birthday">
+      <select id="month"></select>
+      <select id="day"></select>
+      <select id="year"></select>
+  </div>
+
+  <label>Name</label>
+  <input id="fullName" type="text" placeholder="Full name" required>
+
+  <label>Username</label>
+  <input id="username" type="text" placeholder="Username" required>
+
+  <p class="terms">
+    By tapping Submit, you agree to Instagram's
+    <span>Terms</span>, <span>Privacy Policy</span> and
+    <span>Cookies Policy</span>.
+  </p>
+
+  <button type="submit" class="submit">Submit</button>
+  <button type="button" class="login">I already have an account</button>
+
+</form>
+        </div>
+
+        <div class="footer">
+            <p>Meta · About · Blog · Jobs · Help · API · Privacy · Terms · Locations</p>
+            <br>
+            <p>© 2026 Instagram from Meta</p>
+            <br>
+        </div>
+    </div>
+
+</body>
+<script src="signup.js"></script>
+
+</html>

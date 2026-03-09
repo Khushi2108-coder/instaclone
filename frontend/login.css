@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: white;
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT SIDE */
+.left-section {
+  flex: 1;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 120px;
+}
+
+.logo {
+  width: 60px;
+  margin-bottom: 30px;
+}
+
+.left-section h1 {
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.2;
+  max-width: 500px;
+}
+
+.highlight {
+  background: linear-gradient(45deg, #ff512f, #dd2476, #ff00cc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* RIGHT SIDE */
+.right-section {
+  flex: 1;
+  background-color: #0d1b24;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 380px;
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.input-field {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #2a3c46;
+  background-color: transparent;
+  color: white;
+  font-size: 14px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #3797f0;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background-color: #1877f2;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.login-btn:hover {
+  background-color: #0f5dc2;
+}
+
+.forgot {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 14px;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.divider {
+  height: 1px;
+  background-color: #2a3c46;
+  margin: 25px 0;
+}
+
+.facebook-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: 1px solid #2a3c46;
+  background: transparent;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: 1px solid #3797f0;
+  background: transparent;
+  color: #3797f0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.signup-btn:hover {
+  background-color: rgba(55, 151, 240, 0.1);
+}
+
+.meta {
+  text-align: center;
+  margin-top: 25px;
+  color: #999;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .left-section {
+    display: none;
+  }
+}
